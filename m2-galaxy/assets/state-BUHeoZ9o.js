@@ -1,0 +1,1 @@
+import{t as e}from"./react-DUXHritp.js";var t={unifiedTab:`calls`,classicTab:`recents`,filter:`all`,typed:``,openVoicemail:null},n=e()(e=>({...t,setUnifiedTab:t=>{e({unifiedTab:t})},setClassicTab:t=>{e({classicTab:t})},setFilter:t=>{e({filter:t})},setTyped:t=>{e({typed:t.slice(0,24)})},setOpenVoicemail:t=>{e({openVoicemail:t})},reset:()=>{e(t)}}));export{n as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./react-DUXHritp.js";var t={mapStyle:`standard`,tab:`map`,selected:null,sharing:!1,follow:!0,toast:null},n=e()(e=>({...t,set:t=>{e(t)},show:t=>{e(e=>({toast:{text:t,n:(e.toast?.n??0)+1}}))},reset:()=>{e(t)}}));export{n as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./react-DUXHritp.js";var t=e(e=>({open:null,set:t=>{e({open:t})}}));export{t};

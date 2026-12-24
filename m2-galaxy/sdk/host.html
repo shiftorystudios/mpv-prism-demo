@@ -1,0 +1,22 @@
+<!doctype html>
+<!--
+  The SDK host page (Wire Wave 8; decision 170; spike S3). An SDK app's page
+  runs in a frame inside this page, from its own resource's origin
+  (https://cfx-nui-<resource>), so the phone page's policy stays strict. The
+  app's frame may run scripts, keep its own origin and send forms; it can't
+  reach the phone, navigate the game's page, open windows, or use the camera,
+  microphone, location, screen or clipboard. host.js passes messages between
+  the app and the phone, checking where each comes from.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; frame-src https: http://localhost:* http://127.0.0.1:* 'self'; img-src 'none'; connect-src 'none'; worker-src 'none'; form-action 'none'; base-uri 'none'"
+    />
+    <link rel="stylesheet" href="host.css" />
+    <script src="host.js" defer></script>
+  </head>
+  <body></body>
+</html>
