@@ -1,1 +1,0 @@
-import{t as e}from"./react-DUXHritp.js";var t=e()(()=>({name:``,camera:{rear:[{zoom:1,mm:26,name:`Main`}],digitalZoomMax:5,front:``},cameraControl:!1,unlock:`face`,skin:`ios`}));function n(e){return e===`oneui`?`oneui`:`ios`}function r(e){return e===`passcode`?`face`:e}export{r as n,t as r,n as t};
