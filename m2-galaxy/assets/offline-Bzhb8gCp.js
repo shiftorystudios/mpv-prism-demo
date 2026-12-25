@@ -1,0 +1,1 @@
+import{i as e,t}from"./react-DB-4Zxce.js";import{a as n}from"./AppEnvironment-xxpB6Q2e.js";import{t as r}from"./online-EkBCOvgX.js";var i=e(t(),1);function a(e){let t=n();return(0,i.useMemo)(()=>({invoke:(n,i)=>n.startsWith(e)&&!r()?Promise.reject(Error(`No connection`)):t.invoke(n,i),on:(e,n)=>t.on(e,n)}),[t,e])}export{a as t};
