@@ -1,1 +1,0 @@
-import{n as e}from"./index-_A2_Gnby.js";import{n as t}from"./OuApp-DR1rMfTO.js";import{CameraScreen as n}from"./CameraScreen-BKbA9TFJ.js";var r=e();function i({action:e}){return(0,r.jsx)(t,{children:(0,r.jsx)(n,{purpose:e===`locked`?`lock`:`app`,initialMode:e===`video`?`video`:`photo`,initialFacing:e===`selfie`?`front`:`back`},e??`camera`)})}export{i as default};
