@@ -1,1 +1,0 @@
-import{n as e}from"./index-BSfI9RwI.js";import{n as t}from"./OuApp-Du36uzTc.js";import{CameraScreen as n}from"./CameraScreen-Bac77maP.js";var r=e();function i({action:e}){return(0,r.jsx)(t,{children:(0,r.jsx)(n,{purpose:e===`locked`?`lock`:`app`,initialMode:e===`video`?`video`:`photo`,initialFacing:e===`selfie`?`front`:`back`},e??`camera`)})}export{i as default};
