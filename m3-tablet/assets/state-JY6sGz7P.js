@@ -1,0 +1,1 @@
+import{t as e}from"./react-DUXHritp.js";var t=e()(e=>({editor:null,poster:!1,share:null,lists:null,openEditor:t=>{e({editor:t})},closeEditor:()=>{e({editor:null,poster:!1})},setPoster:t=>{e({poster:t})},setShare:t=>{e({share:t})},setLists:t=>{e({lists:t})},reset:()=>{e({editor:null,poster:!1,share:null,lists:null})}}));export{t};

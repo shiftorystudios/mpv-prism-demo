@@ -1,0 +1,1 @@
+var e={contacts:`contacts`,media:`photos`,recorder:`microphone`,location:`location`,notifications:`notifications`};export{e as t};

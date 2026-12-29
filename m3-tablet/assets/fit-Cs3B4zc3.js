@@ -1,0 +1,1 @@
+var e={near:.6,far:.08};function t(t,n,r,i=56){if(t.length===0)return{centre:{x:0,y:0},zoom:e.near};let a=t.map(e=>e.x),o=t.map(e=>e.y),s=Math.min(...a),c=Math.max(...a),l=Math.min(...o),u=Math.max(...o),d=Math.max(1,c-s),f=Math.max(1,u-l),p=Math.max(e.far,Math.min(e.near,(n-i*2)/d,(r-i*2)/f));return{centre:{x:(s+c)/2,y:(l+u)/2},zoom:Math.round(p*1e3)/1e3}}export{t};
